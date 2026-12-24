@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+release/
+*.spec
+config.json
+ContentGrabberCache/
+输出/
+抓取输出/
+小说/
+*.log
